@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обробка контактів</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📇 Обробник контактів</h1>
+        <p>Вставте список контактів у поле нижче. Кожен контакт має бути на новому рядку.</p>
+        
+        <textarea id="bulk-input" rows="10" placeholder="Наприклад:
+Іван Петренко, 099-123-45-67, клієнт
+Олена, 050 765 43 21, доставка
+Сервіс, 044 555 88 99"></textarea>
+        
+        <div class="controls">
+            <button id="process-btn">Обробити та додати</button>
+            <button id="clear-btn">Очистити список</button>
+        </div>
+
+        <h2>Збережені контакти</h2>
+      
+           <div class="counters-wrapper sticky-counters">
+            <div class="counter-box">
+                <p>Загалом оброблено</p>
+                <span id="total-count" class="count">0</span>
+            </div>
+            <div class="counter-box">
+                <p>Позитивних</p>
+                <span id="positive-count" class="count positive">0</span>
+            </div>
+            <div class="counter-box">
+                <p>Негативних</p>
+                <span id="negative-count" class="count negative">0</span>
+            </div>
+        </div>
+        <div id="contacts-list">
+            <p class="placeholder">Ваші контакти з'являться тут...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
